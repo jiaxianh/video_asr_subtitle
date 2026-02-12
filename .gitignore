@@ -1,0 +1,19 @@
+# Temp files
+temp_audio/
+output/
+progress.json
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
